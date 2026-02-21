@@ -89,7 +89,7 @@
 *Stored in `~/.openclaw/skills/` (Safe from updates)*
 | Skill Name | Path | Description |
 | :--- | :--- | :--- |
-| **twse-stock** | `~/.openclaw/skills/twse-stock` | Fetches daily quotes and market index from Taiwan Stock Exchange (TWSE) via `scripts/quote.py`. |
+| **tw-stock-quote** | `~/.openclaw/skills/twse-stock` | Fetches Taiwan stock daily quotes (TWSE with TPEX fallback) and prints a fixed-format post-market report via `scripts/quote.py`. |
 | **google-ai-quota** | `~/.openclaw/skills/google-ai-quota` |[DO Not USE - Google ToS Issue] Checks Google AI model quota/availability (Gemini, Claude, GPT) via Cloud Code API. Shows remaining time until reset. |
 
 ### Available Skills (Built-in)
